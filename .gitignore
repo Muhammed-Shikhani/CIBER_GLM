@@ -1,0 +1,13 @@
+# GRIB files
+*.grib
+*.grb
+*.grib2
+*.grb2
+
+# NetCDF files
+*.nc
+*.nc4
+*.cdf
+
+# Optional: large binary data
+*.bin
